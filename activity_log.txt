@@ -18,3 +18,5 @@
 [2026-03-31 21:31:19] [FAIL] [a] Failed login
 [2026-03-31 21:31:23] [FAIL] [a] Failed login
 [2026-03-31 21:32:23] [LOGIN] [a] Successful login
+[2026-04-01 09:04:15] [REGISTER] [kishan] User registered
+[2026-04-01 09:04:32] [LOGIN] [kishan] Successful login
